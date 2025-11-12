@@ -1,0 +1,87 @@
+
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard Analisis PBD - Pendidikan Islam Tahun 2 (Kelas SAFA)</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;margin:20px;background:#f7f9fc;color:#0b2545}
+.card{background:#fff;padding:16px;border-radius:10px;box-shadow:0 2px 6px rgba(10,10,30,0.06);margin-bottom:16px}
+.header{display:flex;align-items:center;justify-content:space-between}
+h1{font-size:18px;margin:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.table-wrap{overflow:auto}
+table{width:100%;border-collapse:collapse}
+th,td{padding:8px;border-bottom:1px solid #eee;text-align:left}
+.filter{margin:10px 0}
+</style>
+</head>
+<body>
+<div class="card header"><h1>Dashboard Analisis PBD - Pendidikan Islam Tahun 2 (Kelas SAFA)</h1><div>Guru: Nik Mazlee bin Muhammad | Sesi: 2025/2026</div></div>
+
+<div class="grid">
+  <div class="card">
+    <canvas id="tpPie"></canvas>
+  </div>
+  <div class="card">
+    <canvas id="usahaBar"></canvas>
+  </div>
+</div>
+
+<div class="card">
+  <h3>Senarai Murid (Ringkasan)</h3>
+  <div class="table-wrap">
+    <table id="tbl">
+      <thead><tr><th>No</th><th>Nama</th><th>Jantina</th><th>TP</th><th>Usaha</th></tr></thead>
+      <tbody>
+<tr><td>1</td><td>AIRIS ARISSA BINTI MOHD NAFI</td><td>P</td><td>TP5</td><td>SANGAT TINGGI</td></tr>
+<tr><td>2</td><td>AISYA ERINA BINTI MUHAMAD HILMI</td><td>P</td><td>TP5</td><td>SANGAT TINGGI</td></tr>
+<tr><td>3</td><td>AMALIN HUSNA BINTI AHMAD AIMI ADZIMI</td><td>P</td><td>TP4</td><td>TINGGI</td></tr>
+<tr><td>4</td><td>AMMAR AFIF BIN MUHAMAD ROZUAN</td><td>L</td><td>TP5</td><td>SANGAT TINGGI</td></tr>
+<tr><td>5</td><td>CHE MIRZA DIRHAM BIN CHE MOHD NAZLI</td><td>L</td><td>TP5</td><td>SANGAT TINGGI</td></tr>
+<tr><td>6</td><td>CHE NUR ALEESYA IRDINA BINTI CHE MOHD SHAFIQ</td><td>P</td><td>TP4</td><td>TINGGI</td></tr>
+<tr><td>7</td><td>IZZ IRFAN BIN MOHD SUKRI</td><td>L</td><td>TP5</td><td>SANGAT TINGGI</td></tr>
+<tr><td>8</td><td>MOHAMAD AMSYAR BIN MOHD BADROL</td><td>L</td><td>TP3</td><td>SEDERHANA</td></tr>
+<tr><td>9</td><td>MOHAMAD IFFAT HAFIFI BIN MARSUDDI</td><td>L</td><td>TP4</td><td>TINGGI</td></tr>
+<tr><td>10</td><td>MUHAMAD AMEER FIRDAUS BIN MOHAMAD SAMSUL IZANI</td><td>L</td><td>TP4</td><td>TINGGI</td></tr>
+<tr><td>11</td><td>MUHAMAD SYAFIQ RIZQI BIN MOHD RIZUAN</td><td>L</td><td>TP4</td><td>TINGGI</td></tr>
+<tr><td>12</td><td>MUHAMMAD AL-FAIZIN BIN MOHD HAZRUL</td><td>L</td><td>TP5</td><td>SANGAT TINGGI</td></tr>
+<tr><td>13</td><td>MUHAMMAD IZZ AFEEF BIN MOHD SHAHIZAD</td><td>L</td><td>TP5</td><td>SANGAT TINGGI</td></tr>
+<tr><td>14</td><td>MUHAMMAD KHAIRUL IKHWAN BIN MUHAMMAD KAMARULZAMAN</td><td>L</td><td>TP4</td><td>TINGGI</td></tr>
+<tr><td>15</td><td>MUHAMMAD RAFIE BIN MOHD IRWAN</td><td>L</td><td>TP4</td><td>TINGGI</td></tr>
+<tr><td>16</td><td>MUHAMMAD RIFQI AMZAR BIN AZMAN</td><td>L</td><td>TP5</td><td>TINGGI</td></tr>
+<tr><td>17</td><td>NIK MOHAMAD RAFIQ ZAKWAN BIN NIK MOHAMAD RAMZIE</td><td>L</td><td>TP5</td><td>SANGAT TINGGI</td></tr>
+<tr><td>18</td><td>NIQ HANA FAIHA BINTI AZRAN</td><td>P</td><td>TP5</td><td>SANGAT TINGGI</td></tr>
+<tr><td>19</td><td>NUR AINA DELISHA BINTI MOHD SHARUDDIN</td><td>P</td><td>TP4</td><td>SANGAT TINGGI</td></tr>
+<tr><td>20</td><td>NUR ARIANA BINTI ANUAR</td><td>P</td><td>TP5</td><td>SANGAT TINGGI</td></tr>
+<tr><td>21</td><td>NUR AUNI FILZAH BINTI MOHD SYAIFUL BAHARI</td><td>P</td><td>TP4</td><td>SANGAT TINGGI</td></tr>
+<tr><td>22</td><td>NUR FALISHA QAISARA BINTI MOHD SUKERI</td><td>P</td><td>TP5</td><td>SANGAT TINGGI</td></tr>
+<tr><td>23</td><td>NUR HASYA NAUFA BINTI ZHARIF HANIS</td><td>P</td><td>TP4</td><td>TINGGI</td></tr>
+<tr><td>24</td><td>NUR IFFAH SOLEHAH BINTI MOHAMMAD NOR AZAN</td><td>P</td><td>TP4</td><td>SANGAT TINGGI</td></tr>
+<tr><td>25</td><td>NUR IFFAT AULIA BINTI ISMAIL</td><td>P</td><td>TP4</td><td>TINGGI</td></tr>
+<tr><td>26</td><td>NUR IRDINA SOFIA BINTI MAHADI</td><td>P</td><td>TP5</td><td>SANGAT TINGGI</td></tr>
+<tr><td>27</td><td>NUR SYIFAA SYAZANI BINTI IBRAHIM</td><td>P</td><td>TP3</td><td>TINGGI</td></tr>
+<tr><td>28</td><td>NUR ZUYYIN HAFIYA BINTI MOHD ZULKHAIRUL HAFIZ</td><td>P</td><td>TP4</td><td>SANGAT TINGGI</td></tr>
+<tr><td>29</td><td>RAJA NUR AL-HUSNA BINTI RAJA ASMAWI</td><td>P</td><td>TP4</td><td>TINGGI</td></tr>
+<tr><td>30</td><td>SITI NOR ALEESYA SUMAYYAH BINTI MUHAMMAD SUHAIMI</td><td>P</td><td>TP4</td><td>TINGGI</td></tr>
+<tr><td>31</td><td>WAN IFFAT AMANI BINTI WAN MOHD AZMIE</td><td>P</td><td>TP4</td><td>TINGGI</td></tr>
+<tr><td>32</td><td>WAN MUHAMMAD ASYIQULLAH BIN WAN MOHD YUSRI</td><td>L</td><td>TP4</td><td>TINGGI</td></tr>
+<tr><td>33</td><td>ZIDAN BIN ZAKARIA</td><td>L</td><td>TP5</td><td>SANGAT TINGGI</td></tr>
+
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+const tpData = {labels: ['TP4', 'TP5', 'TP3'],
+datasets:[{data:[17, 14, 2],backgroundColor:['#1f77b4','#2ca02c','#ff7f0e','#9467bd','#8c564b','#7f7f7f']}]};
+const usahaData = {labels: ['SANGAT TINGGI', 'TINGGI', 'SEDERHANA'],datasets:[{label:'Bilangan Murid',data:[17, 15, 1],backgroundColor:'#1f77b4'}]};
+
+new Chart(document.getElementById('tpPie'),{type:'pie',data:tpData,options:{responsive:true}});
+new Chart(document.getElementById('usahaBar'),{type:'bar',data:usahaData,options:{responsive:true,plugins:{legend:{display:false}}}});
+</script>
+</body>
+</html>
